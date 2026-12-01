@@ -1,0 +1,41 @@
+error: XDG_RUNTIME_DIR is invalid or not set in the environment.
+Nov 30, 2026 6:03:30 PM sun.java2d.vulkan.VKEnv init
+WARNING: Vulkan backend is not available
+sun.java2d.vulkan.VKEnv$VKInitializationException: Vulkan on XToolkit is in an experimental state, provide -Dsun.java2d.vulkan.allowExperimental.XToolkit=true to enable
+	at java.desktop/sun.java2d.vulkan.VKEnv.initPlatformX11(VKEnv.java:86)
+	at java.desktop/sun.awt.X11.XToolkit.lambda$static$0(XToolkit.java:511)
+	at java.desktop/sun.java2d.vulkan.VKEnv.init(VKEnv.java:103)
+	at java.desktop/sun.awt.X11.XToolkit.<clinit>(XToolkit.java:511)
+	at java.desktop/sun.awt.PlatformGraphicsInfo.createToolkit(PlatformGraphicsInfo.java:69)
+	at java.desktop/java.awt.Toolkit.getDefaultToolkit(Toolkit.java:580)
+	at com.intellij.platform.ide.bootstrap.UiKt$initAwtToolkit$2.invokeSuspend(ui.kt:146)
+	at com.intellij.platform.ide.bootstrap.UiKt$initAwtToolkit$2.invoke(ui.kt)
+	at com.intellij.platform.ide.bootstrap.UiKt$initAwtToolkit$2.invoke(ui.kt)
+	at kotlinx.coroutines.intrinsics.UndispatchedKt.startUndispatched(Undispatched.kt:67)
+	at kotlinx.coroutines.intrinsics.UndispatchedKt.startUndispatchedOrReturn(Undispatched.kt:43)
+	at kotlinx.coroutines.BuildersKt__Builders_commonKt.withContext(Builders.common.kt:497)
+	at kotlinx.coroutines.BuildersKt.withContext(Unknown Source)
+	at com.intellij.platform.diagnostic.telemetry.impl.TracerKt.span(tracer.kt:62)
+	at com.intellij.platform.diagnostic.telemetry.impl.TracerKt.span$default(tracer.kt:55)
+	at com.intellij.platform.ide.bootstrap.UiKt.initAwtToolkit(ui.kt:145)
+	at com.intellij.platform.ide.bootstrap.UiKt.access$initAwtToolkit(ui.kt:1)
+	at com.intellij.platform.ide.bootstrap.UiKt$scheduleInitAwtToolkit$task$1$1.invokeSuspend(ui.kt:130)
+	at kotlin.coroutines.jvm.internal.BaseContinuationImpl.resumeWith(ContinuationImpl.kt:34)
+	at kotlinx.coroutines.DispatchedTask.run(DispatchedTask.kt:100)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler.runSafely(CoroutineScheduler.kt:725)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runDefaultDispatcherTask(CoroutineScheduler.kt:1286)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.executeTask(CoroutineScheduler.kt:999)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.runWorker(CoroutineScheduler.kt:890)
+	at kotlinx.coroutines.scheduling.CoroutineScheduler$Worker.run(CoroutineScheduler.kt:877)
+
+Installation home directory: file:////home/hatch/workspace/.tools/rider-2026.3.0.2
+System directory: file:////root/.cache/JetBrains/Rider2026.3
+Config directory: file:////root/.config/JetBrains/Rider2026.3
+Log directory: file:////root/.cache/JetBrains/Rider2026.3/log
+Debug | ByteBufferAsyncProcessor  | 24:DefaultDispatcher-worker-2 | PAUSE ('Socket not connected') :: {id = FrontendToBackend/Sender, state = 'Initialized'} 
+Debug | Server                    | 49:FrontendToBackend | FrontendToBackend: listening /127.0.0.1:36231 
+Installation home directory: file:////home/hatch/workspace/.tools/rider-2026.3.0.2
+System directory: file:////root/.cache/JetBrains/Rider2026.3
+Config directory: file:////root/.config/JetBrains/Rider2026.3
+Log directory: file:////root/.cache/JetBrains/Rider2026.3/log
+GUI_EXIT=1

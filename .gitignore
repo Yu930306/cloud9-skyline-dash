@@ -1,0 +1,7 @@
+.godot/
+build/
+*.import
+
+# build/ holds the demo video + desktop zips for itch.io/YouTube upload.
+# It is intentionally not committed (regenerable, ~135 MB); media/ holds the
+# small screenshots that the README embeds.

@@ -1,0 +1,27 @@
+error: XDG_RUNTIME_DIR is invalid or not set in the environment.
+Nov 30, 2026 5:34:59 PM java.util.prefs.FileSystemPreferences setupUserRoot
+INFO: Created user preferences directory.
+Installation home directory: file:////home/hatch/workspace/.tools/rider-2026.3.0.2
+System directory: file:////root/.cache/JetBrains/Rider2026.3
+Config directory: file:////root/.config/JetBrains/Rider2026.3
+Log directory: file:////root/.cache/JetBrains/Rider2026.3/log
+Debug | ByteBufferAsyncProcessor  | 33:DefaultDispatcher-worker-6 | PAUSE ('Socket not connected') :: {id = FrontendToBackend/Sender, state = 'Initialized'} 
+Debug | Server                    | 43:FrontendToBackend | FrontendToBackend: listening /127.0.0.1:44575 
+Installation home directory: file:////home/hatch/workspace/.tools/rider-2026.3.0.2
+System directory: file:////root/.cache/JetBrains/Rider2026.3
+Config directory: file:////root/.config/JetBrains/Rider2026.3
+Log directory: file:////root/.cache/JetBrains/Rider2026.3/log
+Starting up JetBrains Rider 2026.3.0.2 (build RD-263.7307.355)…done.
+Opening project….done.
+Initializing project…Using default project profile
+done.
+Inspecting with the 'Project Default' profile
+.Detected 0 package.json files under the project to install dependencies
+
+Scanning scope…
+
+Analyzing code
+.
+Done.
+
+INSPECT_EXIT=0
